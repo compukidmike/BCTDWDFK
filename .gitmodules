@@ -1,3 +1,0 @@
-[submodule "Firmware/WLED"]
-	path = Firmware/WLED
-	url = https://github.com/Aircoookie/WLED.git

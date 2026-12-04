@@ -30,7 +30,7 @@ Push the pins from the back to the front of the badge. They will be tight so it 
 Remove the ESP32 module so you can access the pads to solder the button:
 ![IMG_0253](https://github.com/user-attachments/assets/7f568535-de28-4f7e-8104-f9816c3e2940)
 
-Push the button where the doorknow goes, and the pins will push through to the back of the door:
+Push the button where the doorknob goes, and the pins will push through to the back of the door:
 ![IMG_0254](https://github.com/user-attachments/assets/c6655dd2-2f82-4280-81c5-4f1aaf911eec)
 
 Solder the 4 pins for the button on the back of the badge (no polarity):
